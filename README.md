@@ -301,6 +301,17 @@ Features:
 
 # 🖼 Dashboard Preview
 
+![Anekantavada Dashboard](charts/anekantavada_dashboard.png)
+![Centroid of Truth](charts/centroid_of_truth.png)
+![Cluster Analysis](charts/cluster_analysis.png)
+![Ensemble Learning Demo](charts/ensemble_learning_demo.png)
+![Feature Importance](charts/feature_importance.png)
+![Perspective Distribution](charts/perspective_distribution.png)
+![Perspective Overlap](charts/perspective_overlap.png)
+![Sentiment Scores](charts/sentiment_scores.png)
+![Truth Reconstruction](charts/truth_reconstruction.png)
+![Variance Analysis](charts/variance_analysis.png)
+
 The dashboard combines storytelling and analytics through:
 
 - Visual illustrations
